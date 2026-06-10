@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Login | SJS Finserve Private Limited</title>
+  <meta name="description" content="Securely log in to your SJS Finserve client portal to access your portfolio, track SIPs and manage your investments." />
+  <link rel="canonical" href="https://sjsfinserve.com/login" />
+  <meta name="theme-color" content="#FE8423" />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="icon" type="image/png" href="https://sjsfinserve.com/wp-content/uploads/2020/07/SJS_FINSERV-removebg-preview.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { primary: { DEFAULT: '#FE8423', 600: '#ef7415', 700: '#d9650c' }, ink: '#1B1D21', navy: { DEFAULT: '#16213A', 700: '#1f2d4d' }, muted: '#69727D', line: '#E6E8EC', tint: '#FFF4EB' },
+      fontFamily: { sans: ['Inter','system-ui','sans-serif'], display: ['Poppins','system-ui','sans-serif'] },
+      maxWidth: { container: '1200px' } } } };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="min-h-screen">
+  <div class="min-h-screen grid lg:grid-cols-2">
+    <!-- ===== Left brand panel ===== -->
+    <aside class="relative hidden lg:flex flex-col justify-between bg-navy-grad text-white p-12 overflow-hidden">
+      <!-- decorative finance glyphs -->
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-[0.07]">
+        <svg class="absolute top-10 left-10" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>
+        <svg class="absolute bottom-16 left-24" width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <svg class="absolute top-1/2 right-12" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.2"><path d="M12 1v22M5 8h9a3 3 0 0 1 0 6H8"/></svg>
+        <svg class="absolute top-20 right-1/3" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+
+      <a href="index.html" class="relative flex items-center gap-2.5 w-max">
+        <span class="grid place-items-center w-11 h-11 rounded-xl bg-primary text-white font-display font-bold text-lg shadow">SJS</span>
+        <span class="leading-tight"><span class="block font-display font-bold text-white text-lg">SJS Finserve</span><span class="block text-[11px] text-white/60">Private Limited</span></span>
+      </a>
+
+      <div class="relative max-w-md">
+        <span class="eyebrow on-dark mb-5">Client Portal</span>
+        <h1 class="font-display font-extrabold text-4xl leading-tight">Welcome back to your wealth journey</h1>
+        <p class="mt-4 text-white/75">Access your portfolio, track your SIPs and stay on top of your financial goals — anytime, anywhere.</p>
+        <ul class="mt-8 space-y-3.5">
+          <li class="flex items-center gap-3 text-white/85"><span class="grid place-items-center w-7 h-7 rounded-full bg-primary/20 text-primary shrink-0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span> Bank-grade security & encryption</li>
+          <li class="flex items-center gap-3 text-white/85"><span class="grid place-items-center w-7 h-7 rounded-full bg-primary/20 text-primary shrink-0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span> Track investments & portfolio 24/7</li>
+          <li class="flex items-center gap-3 text-white/85"><span class="grid place-items-center w-7 h-7 rounded-full bg-primary/20 text-primary shrink-0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span> Manage SIPs and goals in one place</li>
+        </ul>
+      </div>
+
+      <p class="relative text-sm text-white/55">Powered by InvestWell · © <span id="year"></span> SJS Finserve Private Limited</p>
+    </aside>
+
+    <!-- ===== Right form panel ===== -->
+    <main class="flex flex-col p-6 sm:p-10">
+      <!-- top bar (mobile shows logo; both show back link) -->
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="lg:hidden flex items-center gap-2.5">
+          <span class="grid place-items-center w-10 h-10 rounded-xl bg-primary text-white font-display font-bold text-lg shadow">SJS</span>
+          <span class="font-display font-bold text-ink">SJS Finserve</span>
+        </a>
+        <a href="index.html" class="ml-auto inline-flex items-center gap-1.5 text-sm text-muted hover:text-primary-700 transition">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to website
+        </a>
+      </div>
+
+      <div class="flex-1 grid place-items-center py-8">
+        <div class="w-full max-w-md">
+          <div class="text-center lg:text-left">
+            <h2 class="font-display font-bold text-3xl text-ink">Client Login</h2>
+            <p class="text-muted mt-2">Sign in to access your SJS Finserve portfolio.</p>
+          </div>
+
+          <form id="loginForm" class="mt-8 space-y-5" novalidate>
+            <div>
+              <label for="login_user" class="block text-sm font-medium mb-1.5">Username</label>
+              <input id="login_user" name="username" type="text" class="field" placeholder="Enter your username" autocomplete="username" />
+              <p class="field-error-msg">Please enter your username.</p>
+            </div>
+
+            <div>
+              <label for="login_pass" class="block text-sm font-medium mb-1.5">Password</label>
+              <div class="relative">
+                <input id="login_pass" name="password" type="password" class="field pr-12" placeholder="Enter your password" autocomplete="current-password" />
+                <button type="button" id="pwToggle" data-shown="false" aria-label="Show password" class="absolute right-3 top-1/2 -translate-y-1/2 text-muted hover:text-ink transition">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+              <p class="field-error-msg">Please enter your password.</p>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <label class="flex items-center gap-2 text-sm text-ink select-none cursor-pointer">
+                <input type="checkbox" name="rememberMe" class="w-4 h-4 rounded border-line accent-primary" /> Remember me
+              </label>
+              <a href="https://sjsfinserve.investwell.app/app/#/login" target="_blank" rel="noopener" class="text-sm font-medium text-primary-700 hover:underline">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-full btn-lg">Log in</button>
+
+            <p id="loginRedirect" class="hidden text-center text-sm text-muted flex items-center justify-center gap-2">
+              <svg class="animate-spin" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-6.2-8.5"/></svg>
+              Taking you to the secure portal…
+            </p>
+
+            <p class="text-xs text-muted text-center">🔒 You'll be securely redirected to our protected client portal. By logging in, you confirm acceptance of our
+              <a href="#" class="text-primary-700 hover:underline">Terms of Use</a>.
+            </p>
+          </form>
+
+          <!-- OR / app -->
+          <div class="flex items-center gap-4 my-7"><span class="h-px flex-1 bg-line"></span><span class="text-xs text-muted">OR</span><span class="h-px flex-1 bg-line"></span></div>
+          <div class="text-center">
+            <p class="text-sm text-muted mb-3">Prefer the app? Manage everything on the go.</p>
+            <a href="https://sjsfinserve.investwell.app/app/#/login" target="_blank" rel="noopener" class="btn btn-outline w-full">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+              Download the App
+            </a>
+          </div>
+
+          <p class="text-center text-sm text-muted mt-7">New to SJS Finserve? <a href="contact.html" class="font-semibold text-primary-700 hover:underline">Talk to an expert</a></p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/login.js" defer></script>
+  <script>document.getElementById('year') && (document.getElementById('year').textContent = new Date().getFullYear());</script>
+</body>
+</html>
